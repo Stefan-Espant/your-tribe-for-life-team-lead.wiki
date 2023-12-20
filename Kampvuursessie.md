@@ -11,5 +11,5 @@ Vandaag hadden we met het hele team een kampvuursessie. We reflecteerde op de af
 * Goed studenten opgezocht en ervoor gezorgd dat ze jou benaderde
  
 **Tips**
-Probeer een dag te kiezen en die aan te houden
+* Probeer een dag te kiezen en die aan te houden
 
